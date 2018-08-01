@@ -1,3 +1,5 @@
 Welcome to the https://github.com/Cristie/microsoft-graph-docs[microsoft-graph-docs] Wiki.
 
 https://graph.microsoft.com/[Microsoft Graph Endpoint]
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
